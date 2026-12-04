@@ -1,6 +1,6 @@
 (function () {
   const B =
-    "http://plcl.me/images/QXkZi.png";
+    "http://plcl.me/images/MtyzD.png";
 
   const L =
     "https://urlpsjshorten.com/pengaduanmemberloveabelpsj";
