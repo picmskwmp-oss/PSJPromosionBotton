@@ -1,6 +1,6 @@
 (function () {
   const B =
-    "https://www.image2url.com/r2/default/files/1788061831137-701aa385-fe46-4f9b-b595-baf9c4601eed.jpg";
+    "http://plcl.me/images/QXkZi.png";
 
   const L =
     "https://urlpsjshorten.com/pengaduanmemberloveabelpsj";
